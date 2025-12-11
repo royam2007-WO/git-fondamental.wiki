@@ -46,6 +46,18 @@
 * [Code of Conduct](Code-of-Conduct)
 
 ```mermaid
+graph TD
+    A[Début] --> B{Utilisateur connecté?}
+    B -->|Oui| C[Afficher dashboard]
+    B -->|Non| D[Page de connexion]
+    D --> E[Saisir identifiants]
+    E --> F{Identifiants valides?}
+    F -->|Oui| C
+    F -->|Non| G[Afficher erreur]
+    G --> D
+```
+
+```mermaid
 sequenceDiagram
     participant Client
     participant API
@@ -55,4 +67,22 @@ sequenceDiagram
     API->>Database: INSERT user
     Database-->>API: User created
     API-->>Client: 201 Created
+```
+
+```mermaid
+classDiagram
+    class User {
+        +int id
+        +string name
+        +string email
+        +login()
+        +logout()
+    }
+    class Task {
+        +int id
+        +string title
+        +boolean completed
+        +complete()
+    }
+    User "1" --> "*" Task : owns
 ```
