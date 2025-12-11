@@ -8,7 +8,7 @@
 
 ## 📖 Table des matières
 
-- [Fonctionnalités](#fonctionnalités)
+- [Fonctionnalitésfonctionnalités)
 - [Installation](#installation)
 - [Utilisation](#utilisation)
 - [Configuration](#configuration)
