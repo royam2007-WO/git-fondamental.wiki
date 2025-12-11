@@ -1,4 +1,4 @@
-# 📋 TaskMaster
+ 📋 TaskMaster
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
 ![Python](https://img.shields.io/badge/python-3.8+-green)
@@ -6,7 +6,7 @@
 
 > Une application CLI simple et puissante pour gérer vos tâches quotidiennes.
 
-## 📖 Table des matières
+ 📖 Table des matières
 
 - [Fonctionnalités](#fonctionnalités)
 - [Installation](#installation)
